@@ -1,6 +1,6 @@
 {
   "_comment": "Registre anti-doublon : toute étude déjà proposée à la veille (résumée OU écartée) y figure et ne sera plus jamais re-proposée. Écrit par l'AGENT (pas par le script). Clé = identifiant stable (pmid:/doi:/nct:).",
-  "last_run_utc": "2026-11-09T04:21:15+00:00",
+  "last_run_utc": "2026-11-30T04:23:12+00:00",
   "seen": {
     "doi:10.1111/acps.70110": {
       "first_week": "2026-W24",
@@ -341,6 +341,41 @@
       "first_week": "2026-W42",
       "status": "ecarte",
       "title": "RTMS Versus Fluvoxamine in the Treatment of OCD: A Randomized Open-label Pilot Study"
+    },
+    "pmid:43064005": {
+      "first_week": "2026-W49",
+      "status": "resume",
+      "title": "Transdiagnostic effects of medial prefrontal cortex (mPFC) repetitive transcranial magnetic stimulation (rTMS): A systematic review and meta-analysis of sham-controlled trials"
+    },
+    "pmid:42680058": {
+      "first_week": "2026-W49",
+      "status": "resume",
+      "title": "Efficacy, safety and moderating factors of repetitive transcranial magnetic stimulation in post-traumatic stress disorder: A systematic review and meta-analysis"
+    },
+    "doi:10.3389/fpsyt.2026.1756576": {
+      "first_week": "2026-W49",
+      "status": "resume",
+      "title": "Efficacy of transcranial magnetic stimulation in the treatment of combat-related PTSD: a systematic review and meta-analysis"
+    },
+    "pmid:42402165": {
+      "first_week": "2026-W49",
+      "status": "resume",
+      "title": "Reductions in posttraumatic stress disorder re-experiencing frequency from repetitive transcranial magnetic stimulation combined with Cognitive Processing Therapy"
+    },
+    "pmid:42572071": {
+      "first_week": "2026-W49",
+      "status": "resume",
+      "title": "Efficacy of a high-frequency repetitive transcranial magnetic stimulation for craving reduction in adolescents with gaming disorder: a 4-week randomized control trial with 24-week follow-up"
+    },
+    "pmid:43038699": {
+      "first_week": "2026-W49",
+      "status": "ecarte",
+      "title": "The effects of a single session of bilateral DLPFC tDCS on cue-induced craving and pupillary responses in women with methamphetamine addiction: A randomized controlled trial"
+    },
+    "pmid:42957087": {
+      "first_week": "2026-W49",
+      "status": "ecarte",
+      "title": "Transcranial alternating current stimulation as psychiatric intervention: A meta-analytic primer"
     }
   }
 }

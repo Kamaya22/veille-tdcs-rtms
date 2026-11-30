@@ -1,0 +1,57 @@
+[
+  {
+    "id": "pmid:43064005",
+    "venue_id": "neuroscience-biobehavioral-reviews",
+    "source": "pubmed",
+    "modality": "rTMS",
+    "indication": "transdiagnostique (TOC, schizophrénie, addiction, dépression)",
+    "evidence_type": "meta-analysis",
+    "peer_reviewed": true,
+    "open_access": false,
+    "year": 2026
+  },
+  {
+    "id": "pmid:42680058",
+    "venue_id": "progress-neuropsychopharmacology",
+    "source": "pubmed",
+    "modality": "rTMS",
+    "indication": "PTSD",
+    "evidence_type": "meta-analysis",
+    "peer_reviewed": true,
+    "open_access": false,
+    "year": 2026
+  },
+  {
+    "id": "doi:10.3389/fpsyt.2026.1756576",
+    "venue_id": "frontiers-in-psychiatry",
+    "source": "pubmed",
+    "modality": "rTMS",
+    "indication": "PTSD",
+    "evidence_type": "meta-analysis",
+    "peer_reviewed": true,
+    "open_access": true,
+    "year": 2026
+  },
+  {
+    "id": "pmid:42402165",
+    "venue_id": "international-review-psychiatry",
+    "source": "pubmed",
+    "modality": "rTMS",
+    "indication": "PTSD",
+    "evidence_type": "rct",
+    "peer_reviewed": true,
+    "open_access": false,
+    "year": 2026
+  },
+  {
+    "id": "pmid:42572071",
+    "venue_id": "european-archives-psychiatry",
+    "source": "pubmed",
+    "modality": "rTMS",
+    "indication": "addiction",
+    "evidence_type": "rct",
+    "peer_reviewed": true,
+    "open_access": false,
+    "year": 2026
+  }
+]
