@@ -1,6 +1,6 @@
 {
   "_comment": "Registre anti-doublon : toute étude déjà proposée à la veille (résumée OU écartée) y figure et ne sera plus jamais re-proposée. Écrit par l'AGENT (pas par le script). Clé = identifiant stable (pmid:/doi:/nct:).",
-  "last_run_utc": "2026-11-30T04:23:12+00:00",
+  "last_run_utc": "2026-12-07T04:33:50+00:00",
   "seen": {
     "doi:10.1111/acps.70110": {
       "first_week": "2026-W24",
@@ -376,6 +376,46 @@
       "first_week": "2026-W49",
       "status": "ecarte",
       "title": "Transcranial alternating current stimulation as psychiatric intervention: A meta-analytic primer"
+    },
+    "pmid:43000346": {
+      "first_week": "2026-W50",
+      "status": "resume",
+      "title": "Acute and long-term effects of repetitive transcranial magnetic stimulation in major depressive episodes: a systematic review and dose-response meta-analysis of randomized sham-controlled trials"
+    },
+    "pmid:43021142": {
+      "first_week": "2026-W50",
+      "status": "resume",
+      "title": "Efficacy and safety of theta-burst stimulation for obsessive-compulsive disorder: a systematic review and meta-analysis"
+    },
+    "doi:10.1016/j.brs.2026.103247": {
+      "first_week": "2026-W50",
+      "status": "resume",
+      "title": "Clinical efficacy of accelerated vs. standard H1-coil TMS dosing: a prospective, multisite, 12-month durability study"
+    },
+    "pmid:42878501": {
+      "first_week": "2026-W50",
+      "status": "resume",
+      "title": "The severity of treatment-resistant depression and the response to repetitive transcranial magnetic stimulation: a prospective, observational, multi-center clinical cohort study"
+    },
+    "pmid:43049125": {
+      "first_week": "2026-W50",
+      "status": "resume",
+      "title": "Repetitive transcranial magnetic stimulation with concomitant pharmacotherapy for addictive disorders: a review of current evidence"
+    },
+    "pmid:41997374": {
+      "first_week": "2026-W50",
+      "status": "ecarte",
+      "title": "Moderators of repetitive transcranial magnetic stimulation treatment effects in depression: a meta-analysis"
+    },
+    "pmid:42892417": {
+      "first_week": "2026-W50",
+      "status": "ecarte",
+      "title": "Transdiagnostic effects of repetitive transcranial magnetic stimulation on cognitive rehabilitation: a systematic review and meta-analysis"
+    },
+    "pmid:42802393": {
+      "first_week": "2026-W50",
+      "status": "ecarte",
+      "title": "Adjunctive repetitive transcranial magnetic stimulation in substance use disorders: an observational comparison"
     }
   }
 }

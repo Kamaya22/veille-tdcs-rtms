@@ -1,0 +1,60 @@
+{
+  "week": "2026-W50",
+  "reported": [
+    {
+      "id": "pmid:43000346",
+      "venue_id": "bmc-medicine",
+      "source": "pubmed",
+      "modality": "rTMS",
+      "indication": "depression",
+      "evidence_type": "meta-analysis",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2026
+    },
+    {
+      "id": "pmid:43021142",
+      "venue_id": "bmc-psychiatry",
+      "source": "pubmed",
+      "modality": "rTMS",
+      "indication": "obsessive-compulsive disorder",
+      "evidence_type": "meta-analysis",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2026
+    },
+    {
+      "id": "doi:10.1016/j.brs.2026.103247",
+      "venue_id": "brain-stimulation",
+      "source": "pubmed",
+      "modality": "rTMS",
+      "indication": "depression",
+      "evidence_type": "cohort",
+      "peer_reviewed": true,
+      "open_access": "unknown",
+      "year": 2026
+    },
+    {
+      "id": "pmid:42878501",
+      "venue_id": "nordic-journal-psychiatry",
+      "source": "pubmed",
+      "modality": "rTMS",
+      "indication": "treatment-resistant depression",
+      "evidence_type": "cohort",
+      "peer_reviewed": true,
+      "open_access": "paywall",
+      "year": 2026
+    },
+    {
+      "id": "pmid:43049125",
+      "venue_id": "expert-review-clinical-pharmacology",
+      "source": "pubmed",
+      "modality": "rTMS",
+      "indication": "addiction",
+      "evidence_type": "systematic-review",
+      "peer_reviewed": true,
+      "open_access": "paywall",
+      "year": 2026
+    }
+  ]
+}
