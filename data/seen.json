@@ -1,6 +1,6 @@
 {
   "_comment": "Registre anti-doublon : toute étude déjà proposée à la veille (résumée OU écartée) y figure et ne sera plus jamais re-proposée. Écrit par l'AGENT (pas par le script). Clé = identifiant stable (pmid:/doi:/nct:).",
-  "last_run_utc": "2026-12-07T04:33:50+00:00",
+  "last_run_utc": "2026-12-14T04:14:35+00:00",
   "seen": {
     "doi:10.1111/acps.70110": {
       "first_week": "2026-W24",
@@ -416,6 +416,26 @@
       "first_week": "2026-W50",
       "status": "ecarte",
       "title": "Adjunctive repetitive transcranial magnetic stimulation in substance use disorders: an observational comparison"
+    },
+    "doi:10.3389/fpsyt.2026.1931768": {
+      "first_week": "2026-W51",
+      "status": "resume",
+      "title": "Repetitive transcranial magnetic stimulation for sustaining the antidepressant effects of sleep deprivation and preventing symptom rebound in depression: a systematic review and preliminary meta-analysis"
+    },
+    "nct:NCT07987525": {
+      "first_week": "2026-W51",
+      "status": "resume",
+      "title": "Comparing tVNS to rTMS and tDCS for Patients With Bipolar Depression"
+    },
+    "pmid:42947345": {
+      "first_week": "2026-W51",
+      "status": "ecarte",
+      "title": "Efficacy of High-Frequency Transcranial Magnetic Stimulation Therapy for Depression With Insomnia Symptoms: A Systematic Review and Meta-Analysis Based on Randomized Controlled Trials"
+    },
+    "doi:10.1002/brb3.71605": {
+      "first_week": "2026-W51",
+      "status": "ecarte",
+      "title": "The Effects of Transcranial Magnetic Stimulation on Alcohol Craving, Efficacy, Emotion, and Cognitive Function in Patients With Alcohol Use Disorders: A Systematic Review and Meta-Analysis of Randomized Controlled Trial"
     }
   }
 }

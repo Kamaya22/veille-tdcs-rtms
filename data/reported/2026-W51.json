@@ -1,0 +1,27 @@
+{
+  "week": "2026-W51",
+  "reported": [
+    {
+      "id": "doi:10.3389/fpsyt.2026.1931768",
+      "venue_id": "frontiers-in-psychiatry",
+      "source": "pubmed",
+      "modality": "rTMS",
+      "indication": "depression",
+      "evidence_type": "meta-analysis",
+      "peer_reviewed": true,
+      "open_access": "open",
+      "year": 2026
+    },
+    {
+      "id": "nct:NCT07987525",
+      "venue_id": "clinicaltrials-gov",
+      "source": "clinicaltrials",
+      "modality": "rTMS",
+      "indication": "bipolar disorder",
+      "evidence_type": "trial-protocol",
+      "peer_reviewed": false,
+      "open_access": "open",
+      "year": 2026
+    }
+  ]
+}
